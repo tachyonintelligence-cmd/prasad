@@ -1,2 +1,5 @@
-# prasad
-Digital visiting card — Prasad [cb:8745c563-b05e-48ab-8c5c-de29d9d4e68d]
+# Prasad — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/prasad/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
